@@ -3,7 +3,7 @@
 A simple to-do list built with HTML, CSS and vanilla JavaScript. Tasks are saved in the browser, so they are still there after you refresh or close the page.
 
 
-**Live demo:** https://your-username.github.io/your-repo-name/
+Live demo: https://github.com/abhinav-13x/To-do-list
 
 ## Features
 
@@ -23,11 +23,11 @@ A simple to-do list built with HTML, CSS and vanilla JavaScript. Tasks are saved
 
 1. Clone the repository
    ```bash
-     git clone https://github.com/your-username/your-repo-name.git
+     git clone https://github.com/abhinav-13x/To-do-list
    ```
 2. Open the folder
    ```bash
-   cd your-repo-name
+   cd To-do-list
    ```
 3. Open `index.html` in your browser. No installation or build step is needed.
 
